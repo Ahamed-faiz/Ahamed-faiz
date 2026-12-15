@@ -1,16 +1,15 @@
+
 <!-- ========================================================= -->
-
 <!--                 AHAMED FAIZ - GITHUB README               -->
-
 <!-- ========================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=AHAMED%20FAIZ&fontSize=45&fontColor=00FF41&fontAlignY=35&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=58&descColor=FFFFFF"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=AHAMED%20FAIZ&fontSize=45&fontColor=00FF41&fontAlignY=35&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20BACKEND%20DEVELOPER&descSize=15&descAlignY=58&descColor=FFFFFF"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Initializing+Developer+Profile...;%3E+Java+Backend+Developer;%3E+Spring+Boot+%7C+REST+APIs+%7C+MySQL;%3E+React.js+%7C+JavaScript+%7C+HTML+%7C+CSS;%3E+Building+Web+Applications...;%3E+System+Online+%E2%9C%93" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Initializing+Developer+Profile...;%3E+Java+Backend+Developer;%3E+Spring+Boot+%7C+REST+APIs+%7C+MySQL;%3E+Hibernate+%7C+Spring+Security+%7C+JWT;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD;%3E+Building+Reliable+Applications...;%3E+System+Online+%E2%9C%93" />
 
 <br><br>
 
@@ -39,15 +38,18 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
 │                                                                      │
-│   USER                : Ahamed Faiz                                 │
-│   ROLE                : Java Backend / Full Stack Developer          │
+│   USER                : Ahamed Faiz                                  │
+│   ROLE                : Java Backend / Software Developer            │
+│   LOCATION            : Dubai, UAE                                   │
 │                                                                      │
 │   PRIMARY STACK       : Java • Spring Boot • MySQL                   │
-│   FRONTEND            : React.js • JavaScript • HTML5 • CSS3         │
-│   API                 : REST APIs • CRUD • Postman                   │
-│   DATABASE            : MySQL • SQL • JDBC • JPA                     │
-│   DEVELOPMENT         : Git • GitHub • Maven                         │
-│   IDE                 : IntelliJ IDEA • VS Code                      │
+│   BACKEND             : REST APIs • Hibernate • JDBC                 │
+│   SECURITY            : Spring Security • JWT • OAuth 2.0            │
+│   DATABASE            : MySQL • SQL                                  │
+│   DEVOPS              : Docker • Kubernetes • GitHub Actions         │
+│   TESTING             : JUnit • Mockito                              │
+│   FRONTEND            : HTML5 • CSS3 • JavaScript                    │
+│   TOOLS               : Git • GitHub • Maven • Postman               │
 │                                                                      │
 │   STATUS              : OPEN TO OPPORTUNITIES                        │
 │                                                                      │
@@ -58,40 +60,56 @@
 
 # `> ABOUT_ME.exe`
 
-I'm a **Java-focused developer** interested in building reliable backend systems and modern web applications.
+I'm a **Java-focused Software Developer** with internship experience in Java Full Stack Development and ERP systems.
 
-My development experience and projects have given me exposure to **Java, Spring Boot, REST APIs, MySQL, React.js and modern web technologies**.
+I have experience developing backend applications using **Java, Spring Boot, RESTful APIs, Hibernate and MySQL**.
 
-I enjoy developing applications, working with databases, creating APIs and connecting backend systems with responsive frontend interfaces.
+My technical interests include backend development, database integration, API development, authentication, application security and DevOps practices.
+
+I enjoy solving programming problems, developing real-world applications and building reliable, maintainable software.
 
 ```text
 JAVA
  ├── Object-Oriented Programming
- ├── Collections
+ ├── Collections Framework
  ├── Exception Handling
  ├── Generics
- ├── Streams
- └── Multithreading
+ ├── Multithreading
+ └── Java 8 Features
 
 SPRING
  ├── Spring Framework
  ├── Spring Boot
+ ├── Spring Security
  ├── Dependency Injection
- ├── Bean Configuration
- ├── Annotation-based Configuration
- └── REST APIs
+ ├── REST APIs
+ ├── Hibernate
+ ├── JDBC
+ └── Microservices
 
 DATABASE
  ├── MySQL
  ├── SQL
- ├── JDBC
- └── JPA
+ ├── CRUD Operations
+ ├── Relational Database Design
+ └── Database Integration
+
+SECURITY
+ ├── JWT Authentication
+ ├── OAuth 2.0
+ ├── BCrypt
+ └── Role-Based Access Control
+
+DEVOPS
+ ├── Docker
+ ├── Kubernetes
+ ├── GitHub Actions
+ └── CI/CD
 
 FRONTEND
- ├── React.js
- ├── JavaScript
  ├── HTML5
- └── CSS3
+ ├── CSS3
+ └── JavaScript Fundamentals
 ```
 
 ---
@@ -100,21 +118,33 @@ FRONTEND
 
 <div align="center">
 
+### `PROGRAMMING LANGUAGES`
+
+<img src="https://skillicons.dev/icons?i=java,cs"/>
+
+<br><br>
+
 ### `BACKEND`
 
-<img src="https://skillicons.dev/icons?i=java,spring,maven"/>
+<img src="https://skillicons.dev/icons?i=spring,maven"/>
 
 <br><br>
 
 ### `FRONTEND`
 
-<img src="https://skillicons.dev/icons?i=react,javascript,html,css"/>
+<img src="https://skillicons.dev/icons?i=html,css,javascript"/>
 
 <br><br>
 
 ### `DATABASE`
 
 <img src="https://skillicons.dev/icons?i=mysql"/>
+
+<br><br>
+
+### `DEVOPS`
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions"/>
 
 <br><br>
 
@@ -134,36 +164,30 @@ FRONTEND
 
 ### ☕ Java
 
-* OOP
-* Collections Framework
-* Exception Handling
-* Generics
-* File Handling
-* Multithreading
-* Java 8 Features
-* Lambda Expressions
-* Functional Interfaces
-* Streams
-* Optional
-* Method References
+- Object-Oriented Programming
+- Collections Framework
+- Exception Handling
+- Generics
+- Multithreading
+- Java 8 Features
+- Problem Solving
+- Application Debugging
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🌱 Spring
+### 🌱 Spring Framework
 
-* Spring Framework
-* Spring Boot
-* Dependency Injection
-* Constructor Injection
-* Setter Injection
-* Bean Configuration
-* Java Configuration
-* Annotation Configuration
-* REST APIs
-* CRUD Operations
-* JPA
+- Spring Framework
+- Spring Boot
+- Dependency Injection
+- REST API Development
+- CRUD Operations
+- Hibernate
+- JDBC
+- Microservices
+- Event-Driven Architecture
 
 </td>
 </tr>
@@ -173,28 +197,57 @@ FRONTEND
 
 ### 🗄️ Database
 
-* MySQL
-* SQL
-* JDBC
-* Joins
-* Foreign Keys
-* CRUD Queries
-* Database Relationships
-* Data Persistence
+- MySQL
+- SQL
+- JDBC
+- Relational Database Design
+- Database Integration
+- CRUD Queries
+- Data Persistence
 
 </td>
 
 <td width="50%" valign="top">
 
-### ⚛️ Frontend
+### 🔐 Security
 
-* React.js
-* JavaScript
-* HTML5
-* CSS3
-* Responsive UI
-* Component-based Development
-* Frontend Integration
+- Spring Security
+- JWT Authentication
+- OAuth 2.0
+- BCrypt
+- Role-Based Access Control
+- Authentication
+- Authorization
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 DevOps
+
+- Docker
+- Kubernetes
+- GitHub Actions
+- CI/CD
+- Git
+- GitHub
+- Maven
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🧪 Testing & Frontend
+
+- JUnit
+- Mockito
+- Spring Boot Testing
+- HTML5
+- CSS3
+- JavaScript Fundamentals
+- Postman
 
 </td>
 </tr>
@@ -202,25 +255,90 @@ FRONTEND
 
 ---
 
+# `> PROFESSIONAL_EXPERIENCE`
+
+## `01 // Java Full Stack Intern`
+
+**Uniq Technologies, India**
+
+`October 2025 - April 2026`
+
+```text
+ROLE : JAVA FULL STACK INTERN
+
+RESPONSIBILITIES:
+
++ Developed RESTful APIs using Java and Spring Boot.
++ Implemented backend business logic and data operations.
++ Designed relational database schemas using MySQL.
++ Developed SQL queries for CRUD operations.
++ Applied Object-Oriented Programming principles.
++ Focused on code reusability and maintainability.
+
+TECHNOLOGIES:
+
+Java | Spring Boot | REST APIs | MySQL | SQL
+```
+
+## `02 // ERP System Intern`
+
+**CodeExperts IT Solutions, Bahrain**
+
+`May 2025`
+
+```text
+ROLE : ERP SYSTEM INTERN
+
+RESPONSIBILITIES:
+
++ Supported ERP application workflows.
++ Assisted with system operations.
++ Worked with functional requirements.
++ Assisted end users with application-related queries.
++ Provided technical guidance.
++ Helped resolve basic system issues.
+
+AREAS:
+
+ERP | Application Support | System Operations
+```
+
+---
+
 # `> PROJECTS`
 
-## `01 // Domestic Animal Disease Identifier`
+## `01 // IT Support Ticket Management System`
 
-### `Frontend Development`
+<badge>Backend Development</badge>
 
-A web application designed to help users identify possible diseases affecting domestic animals through an easy-to-use interface.
+A web-based IT Support Ticket Management application developed to manage employee support requests and streamline ticket workflows.
 
-**My contribution:**
+### Features
 
-* Developed frontend interfaces
-* Created responsive layouts
-* Implemented user interactions
-* Worked on frontend functionality
-* Focused on usability and user experience
+```text
++ Employee Ticket Creation
++ Ticket Assignment
++ Technician Ticket Acceptance
++ Ticket Resolution
++ Ticket Comments
++ Status Tracking
++ Category Management
++ User Management
++ Role-Based Access
++ Admin Management
+```
 
-**Stack**
+**My Contribution:**
 
-`React.js` `JavaScript` `HTML5` `CSS3`
+- Developed RESTful APIs using Java and Spring Boot.
+- Implemented backend functionality for ticket management.
+- Developed role-based access for Admin, Employee and Technician.
+- Integrated MySQL with JPA/Hibernate.
+- Connected the frontend with the Spring Boot backend.
+
+**Technology Stack**
+
+`Java` `Spring Boot` `REST APIs` `MySQL` `JPA` `Hibernate` `HTML` `CSS` `JavaScript`
 
 <br>
 
@@ -230,56 +348,37 @@ A web application designed to help users identify possible diseases affecting do
 
 ---
 
-## `02 // Expense Tracker`
+## `02 // Veterinary Care Chatbot`
 
-A web application designed to manage income and expenses efficiently.
+<badge>Frontend Development</badge>
+
+A web application designed to help users identify potential animal diseases based on symptoms and animal-related inputs.
 
 ### Features
 
 ```text
-+ Add Transactions
-+ Update Transactions
-+ Delete Transactions
-+ Categorize Expenses
-+ View Financial Records
-+ Expense Summaries
++ Symptom Input Interface
++ Animal-Related Information
++ Disease Information
++ Healthcare Recommendations
++ User-Friendly Web Pages
++ Responsive Interface
 ```
 
-**Stack**
+**My Contribution:**
 
-`Java` `Spring Boot` `SQL` `MySQL` `REST APIs`
+- Developed frontend interfaces using HTML, CSS and JavaScript.
+- Created user-friendly symptom input pages.
+- Organized disease-related information.
+- Improved interface usability and user experience.
+
+**Technology Stack**
+
+`HTML5` `CSS3` `JavaScript`
 
 <br>
 
 <a href="YOUR_PROJECT_2_URL">
-<img src="https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
----
-
-## `03 // CRM & Inventory Management`
-
-Worked with **Odoo** in CRM and inventory-management workflows.
-
-### Areas
-
-```text
-CRM
- ├── Customer Management
- └── Business Workflows
-
-Inventory
- ├── Inventory Management
- └── Data Organization
-```
-
-**Technology**
-
-`Odoo` `CRM` `Inventory Management` `ERP`
-
-<br>
-
-<a href="YOUR_PROJECT_3_URL">
 <img src="https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -292,7 +391,7 @@ Inventory
 ```text
                     ┌─────────────────┐
                     │     CLIENT      │
-                    │  React / Web UI │
+                    │   Web Frontend  │
                     └────────┬────────┘
                              │
                              ▼
@@ -310,7 +409,7 @@ Inventory
                              ▼
                     ┌─────────────────┐
                     │   REPOSITORY    │
-                    │    JPA / JDBC   │
+                    │   JPA / JDBC    │
                     └────────┬────────┘
                              │
                              ▼
@@ -326,20 +425,71 @@ Inventory
 
 # `> DEVELOPMENT_TOOLS`
 
-| Tool                 | Purpose                       |
-| :------------------- | :---------------------------- |
-| ☕ **Java**           | Backend Development           |
-| 🌱 **Spring Boot**   | Backend & REST APIs           |
-| ⚛️ **React.js**      | Frontend Development          |
-| 🟨 **JavaScript**    | Web Development               |
-| 🌐 **HTML5 / CSS3**  | UI Development                |
-| 🐬 **MySQL**         | Database Management           |
-| 🔌 **Postman**       | API Testing                   |
-| 🐙 **Git / GitHub**  | Version Control               |
-| 📦 **Maven**         | Build & Dependency Management |
-| 💡 **IntelliJ IDEA** | Java Development              |
-| 📝 **VS Code**       | Frontend Development          |
-| 🏢 **Odoo**          | ERP / CRM                     |
+| Tool | Purpose |
+| :--- | :--- |
+| ☕ **Java** | Backend Development |
+| 🌱 **Spring Boot** | Backend & REST APIs |
+| 🔐 **Spring Security** | Application Security |
+| 🗄️ **Hibernate** | ORM & Database Integration |
+| 🐬 **MySQL** | Database Management |
+| 🐳 **Docker** | Containerization |
+| ☸️ **Kubernetes** | Container Orchestration |
+| ⚙️ **GitHub Actions** | CI/CD Automation |
+| 🧪 **JUnit** | Unit Testing |
+| 🧪 **Mockito** | Mocking & Testing |
+| 🔌 **Postman** | API Testing |
+| 🐙 **Git / GitHub** | Version Control |
+| 📦 **Maven** | Build & Dependency Management |
+| 🌐 **HTML / CSS / JavaScript** | Frontend Development |
+
+---
+
+# `> CERTIFICATIONS`
+
+```text
+01. Internship in Java Full Stack Development
+    Uniq Technologies
+
+02. ERP System Internship
+    CodeExperts IT Solutions
+
+03. Artificial Intelligence
+    Infosys
+
+04. Data Science
+    Infosys
+
+05. Python for Data Science
+    Infosys
+
+06. Machine Learning
+    Infosys
+
+07. Deep Learning
+    Infosys
+
+08. Data Visualization
+    Infosys
+
+09. Employability Skills Development Training Program
+```
+
+---
+
+# `> EDUCATION`
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   DEGREE       : Bachelor of Technology (B.Tech)             │
+│   SPECIALITY   : Information Technology                      │
+│   COLLEGE      : Anjalai Ammal Mahalingam Engineering College │
+│   UNIVERSITY   : Anna University                              │
+│   DURATION     : 2020 - 2024                                  │
+│   STATUS       : COMPLETED                                    │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
 ---
 
@@ -399,8 +549,10 @@ Stack:
     Java
     Spring Boot
     MySQL
-    React.js
+    Hibernate
     REST APIs
+    Docker
+    Kubernetes
 
 Status:
     OPEN_TO_WORK = true
@@ -432,7 +584,7 @@ Everything up-to-date.
 <img src="https://img.shields.io/badge/RESUME-00FF41?style=for-the-badge&logo=readthedocs&logoColor=black"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:ahamedfaiz-s@outlook.com">
 <img src="https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
@@ -445,11 +597,11 @@ Everything up-to-date.
 ```text
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
-║             > CONNECTION ESTABLISHED_                        ║
+║              > CONNECTION ESTABLISHED_                       ║
 ║                                                              ║
-║       Java • Spring Boot • MySQL • React.js                  ║
+║        Java • Spring Boot • MySQL • REST APIs                ║
 ║                                                              ║
-║       Learn  →  Build  →  Debug  →  Improve                  ║
+║        Learn  →  Build  →  Debug  →  Improve                 ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
