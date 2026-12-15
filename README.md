@@ -1,36 +1,36 @@
-# =========================================================
+<!-- ========================================================= -->
 
-# AHAMED FAIZ - GITHUB README
+<!--                 AHAMED FAIZ - GITHUB README               -->
 
-# =========================================================
+<!-- ========================================================= -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=AHAMED%20FAIZ&fontSize=45&fontColor=00FF41&fontAlignY=35&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20BACKEND%20DEVELOPER&descSize=15&descAlignY=58&descColor=FFFFFF](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:003300,100:00ff41\&height=180\&section=header\&text=AHAMED%20FAIZ\&fontSize=45\&fontColor=00FF41\&fontAlignY=35\&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20BACKEND%20DEVELOPER\&descSize=15\&descAlignY=58\&descColor=FFFFFF)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=AHAMED%20FAIZ&fontSize=45&fontColor=00FF41&fontAlignY=35&desc=JAVA%20%7C%20SPRING%20BOOT%20%7C%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=58&descColor=FFFFFF"/>
 
-\<br>
+<br>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Initializing+Developer+Profile...;%3E+Java+Backend+Developer;%3E+Spring+Boot+%7C+REST+APIs+%7C+MySQL;%3E+Hibernate+%7C+Spring+Security+%7C+JWT;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD;%3E+Building+Reliable+Applications...;%3E+System+Online+%E2%9C%93](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=2800\&pause=900\&color=00FF41\&center=true\&vCenter=true\&width=800\&lines=%3E+Initializing+Developer+Profile...;%3E+Java+Backend+Developer;%3E+Spring+Boot+%7C+REST+APIs+%7C+MySQL;%3E+Hibernate+%7C+Spring+Security+%7C+JWT;%3E+Docker+%7C+Kubernetes+%7C+CI%2FCD;%3E+Building+Reliable+Applications...;%3E+System+Online+%E2%9C%93)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Initializing+Developer+Profile...;%3E+Java+Backend+Developer;%3E+Spring+Boot+%7C+REST+APIs+%7C+MySQL;%3E+React.js+%7C+JavaScript+%7C+HTML+%7C+CSS;%3E+Building+Web+Applications...;%3E+System+Online+%E2%9C%93" />
 
-\<br>\<br>
+<br><br>
 
-\<a href="YOUR_PORTFOLIO_URL">
-\<img src="[https://img.shields.io/badge/%3E%20PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/%3E%20PORTFOLIO-00FF41?style=for-the-badge\&logo=googlechrome\&logoColor=black)"/>
-\</a>
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/%3E%20PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/%3E%20LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/%3E%20LINKEDIN-00FF41?style=for-the-badge\&logo=linkedin\&logoColor=black)"/>
-\</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/%3E%20LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
 
-\<a href="YOUR_RESUME_URL">
-\<img src="[https://img.shields.io/badge/%3E%20RESUME-00FF41?style=for-the-badge&logo=readthedocs&logoColor=black](https://img.shields.io/badge/%3E%20RESUME-00FF41?style=for-the-badge\&logo=readthedocs\&logoColor=black)"/>
-\</a>
+<a href="YOUR_RESUME_URL">
+<img src="https://img.shields.io/badge/%3E%20RESUME-00FF41?style=for-the-badge&logo=readthedocs&logoColor=black"/>
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=SYSTEM%20VISITORS&color=00ff41&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&label=SYSTEM%20VISITORS\&color=00ff41\&style=for-the-badge)"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=SYSTEM%20VISITORS&color=00ff41&style=for-the-badge"/>
 
-\</div>
+</div>
 
 ---
 
@@ -43,15 +43,12 @@
 │   ROLE                : Java Backend / Full Stack Developer          │
 │                                                                      │
 │   PRIMARY STACK       : Java • Spring Boot • MySQL                   │
-│   BACKEND             : REST APIs • Hibernate • JDBC                 │
-│   SECURITY            : Spring Security • JWT • OAuth 2.0            │
-│   DATABASE            : MySQL • SQL • JPA                            │
-│   DEVOPS              : Docker • Kubernetes • GitHub Actions         │
-│   TESTING             : JUnit • Mockito                              │
-│   TOOLS               : Git • GitHub • Maven • Postman               │
+│   FRONTEND            : React.js • JavaScript • HTML5 • CSS3         │
+│   API                 : REST APIs • CRUD • Postman                   │
+│   DATABASE            : MySQL • SQL • JDBC • JPA                     │
+│   DEVELOPMENT         : Git • GitHub • Maven                         │
+│   IDE                 : IntelliJ IDEA • VS Code                      │
 │                                                                      │
-│   EDUCATION           : B.Tech Information Technology               │
-│   LOCATION            : Dubai, UAE                                   │
 │   STATUS              : OPEN TO OPPORTUNITIES                        │
 │                                                                      │
 └──────────────────────────────────────────────────────────────────────┘
@@ -61,408 +58,330 @@
 
 # `> ABOUT_ME.exe`
 
-I'm a **Java-focused Software Developer** with internship experience in Java Full Stack Development and ERP System Operations.
+I'm a **Java-focused developer** interested in building reliable backend systems and modern web applications.
 
-I have hands-on experience developing backend functionality using **Java, Spring Boot, RESTful APIs, MySQL and Hibernate**.
+My development experience and projects have given me exposure to **Java, Spring Boot, REST APIs, MySQL, React.js and modern web technologies**.
 
-My technical interests include backend development, database integration, API development, application security and software testing.
-
-I enjoy solving programming problems, developing reliable applications and continuously improving my technical skills.
+I enjoy developing applications, working with databases, creating APIs and connecting backend systems with responsive frontend interfaces.
 
 ```text
 JAVA
  ├── Object-Oriented Programming
- ├── Collections Framework
+ ├── Collections
  ├── Exception Handling
  ├── Generics
- ├── Multithreading
- └── Java Programming
+ ├── Streams
+ └── Multithreading
 
-SPRING FRAMEWORK
+SPRING
  ├── Spring Framework
  ├── Spring Boot
  ├── Dependency Injection
- ├── Spring Security
- ├── RESTful APIs
- ├── CRUD Operations
- └── Hibernate / JPA
+ ├── Bean Configuration
+ ├── Annotation-based Configuration
+ └── REST APIs
 
 DATABASE
  ├── MySQL
  ├── SQL
  ├── JDBC
- ├── Relational Database Design
- └── Database Integration
+ └── JPA
 
-SECURITY
- ├── JWT Authentication
- ├── OAuth 2.0
- ├── BCrypt
- └── Role-Based Access Control
-
-DEVOPS
- ├── Docker
- ├── Kubernetes
- ├── GitHub Actions
- └── CI/CD
-
-TESTING
- ├── JUnit
- ├── Mockito
- └── Spring Boot Testing
-
-WEB TECHNOLOGIES
- ├── HTML
- ├── CSS
- └── JavaScript Fundamentals
+FRONTEND
+ ├── React.js
+ ├── JavaScript
+ ├── HTML5
+ └── CSS3
 ```
-
----
-
-# `> PROFESSIONAL_EXPERIENCE`
-
-## `01 // Java Full Stack Intern`
-
-**Uniq Technologies, India**
-
-`October 2025 – April 2026`
-
-- Developed and integrated RESTful APIs using Java and Spring Boot.
-- Implemented backend business logic to support application functionality and data operations.
-- Designed relational database schemas using MySQL.
-- Implemented SQL queries for CRUD operations.
-- Applied Object-Oriented Programming principles to develop reusable and maintainable Java components.
-
-**Technologies**
-
-`Java` `Spring Boot` `REST APIs` `MySQL` `SQL` `OOP`
-
----
-
-## `02 // ERP System Intern`
-
-**CodeExperts IT Solutions, Bahrain**
-
-`May 2025`
-
-- Supported ERP application workflows and system operations.
-- Assisted with functional requirements.
-- Helped end users with application-related queries.
-- Provided technical guidance and assisted in resolving basic system issues.
-
-**Technologies / Areas**
-
-`ERP` `Application Support` `System Operations` `Technical Support`
 
 ---
 
 # `> TECH_STACK`
 
-\<div align="center">
+<div align="center">
 
-### `BACKEND DEVELOPMENT`
+### `BACKEND`
 
-\<img src="[https://skillicons.dev/icons?i=java,spring,maven](https://skillicons.dev/icons?i=java,spring,maven)"/>
+<img src="https://skillicons.dev/icons?i=java,spring,maven"/>
 
-\<br>\<br>
+<br><br>
 
-### `FRONTEND DEVELOPMENT`
+### `FRONTEND`
 
-\<img src="[https://skillicons.dev/icons?i=html,css,javascript](https://skillicons.dev/icons?i=html,css,javascript)"/>
+<img src="https://skillicons.dev/icons?i=react,javascript,html,css"/>
 
-\<br>\<br>
+<br><br>
 
 ### `DATABASE`
 
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+<img src="https://skillicons.dev/icons?i=mysql"/>
 
-\<br>\<br>
-
-### `DEVOPS & CI/CD`
-
-\<img src="[https://skillicons.dev/icons?i=docker,kubernetes,githubactions](https://skillicons.dev/icons?i=docker,kubernetes,githubactions)"/>
-
-\<br>\<br>
+<br><br>
 
 ### `TOOLS`
 
-\<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,vscode](https://skillicons.dev/icons?i=git,github,postman,idea,vscode)"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode"/>
 
-\</div>
+</div>
 
 ---
 
 # `> CORE_SKILLS`
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### ☕ Java
 
-- Object-Oriented Programming
-- Collections Framework
-- Exception Handling
-- Generics
-- Multithreading
-- Java Programming
-- Problem Solving
-- Debugging
+* OOP
+* Collections Framework
+* Exception Handling
+* Generics
+* File Handling
+* Multithreading
+* Java 8 Features
+* Lambda Expressions
+* Functional Interfaces
+* Streams
+* Optional
+* Method References
 
-\</td>
+</td>
 
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### 🌱 Spring Framework
+### 🌱 Spring
 
-- Spring Framework
-- Spring Boot
-- REST API Development
-- Spring Security
-- Dependency Injection
-- Hibernate
-- JDBC
-- JPA
+* Spring Framework
+* Spring Boot
+* Dependency Injection
+* Constructor Injection
+* Setter Injection
+* Bean Configuration
+* Java Configuration
+* Annotation Configuration
+* REST APIs
+* CRUD Operations
+* JPA
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🗄️ Database
 
-- MySQL
-- SQL
-- CRUD Operations
-- Relational Database Design
-- Database Integration
-- SQL Queries
-- Data Persistence
+* MySQL
+* SQL
+* JDBC
+* Joins
+* Foreign Keys
+* CRUD Queries
+* Database Relationships
+* Data Persistence
 
-\</td>
+</td>
 
-\<td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### 🔐 Security & Authentication
+### ⚛️ Frontend
 
-- JWT Authentication
-- OAuth 2.0
-- BCrypt
-- Role-Based Access Control
-- Spring Security
-- User Authentication
-- Authorization
+* React.js
+* JavaScript
+* HTML5
+* CSS3
+* Responsive UI
+* Component-based Development
+* Frontend Integration
 
-\</td> \</tr>
-
-\<tr> \<td width="50%" valign="top">
-
-### ⚙️ DevOps
-
-- Docker
-- Kubernetes
-- GitHub Actions
-- CI/CD
-- Version Control
-- Git
-- GitHub
-
-\</td>
-
-\<td width="50%" valign="top">
-
-### 🧪 Testing & Tools
-
-- JUnit
-- Mockito
-- Spring Boot Testing
-- Postman
-- Maven
-- IntelliJ IDEA
-- Visual Studio Code
-
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
 # `> PROJECTS`
 
-## `01 // IT Support Ticket Management System`
-
-### `Backend Development | Full Stack Integration`
-
-A web-based IT Support Ticket Management System developed to manage employee support requests and streamline ticket workflows.
-
-**Key Features**
-
-```text
-+ User Management
-+ Role-Based Access Control
-+ Employee Ticket Creation
-+ Technician Assignment
-+ Ticket Acceptance
-+ Ticket Resolution
-+ Comments Management
-+ Ticket Status Tracking
-+ Category Management
-+ Admin Management
-```
-
-**My Contributions**
-
-- Developed RESTful APIs using Java and Spring Boot.
-- Implemented backend functionality for Admin, Employee and Technician roles.
-- Developed ticket creation, assignment, acceptance and resolution workflows.
-- Integrated MySQL with Spring Boot using JPA/Hibernate.
-- Connected the frontend with backend APIs.
-
-**Technology Stack**
-
-`Java` `Spring Boot` `REST APIs` `MySQL` `JPA` `Hibernate` `HTML` `CSS` `JavaScript`
-
-\<br>
-
-\<a href="YOUR_PROJECT_1_URL"> \<img src="[https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge\&logo=github\&logoColor=black)"/> \</a>
-
----
-
-## `02 // Veterinary Care Chatbot`
+## `01 // Domestic Animal Disease Identifier`
 
 ### `Frontend Development`
 
-A veterinary care chatbot interface designed to help users identify potential animal diseases based on symptoms and animal-related inputs.
+A web application designed to help users identify possible diseases affecting domestic animals through an easy-to-use interface.
 
-**Key Features**
+**My contribution:**
+
+* Developed frontend interfaces
+* Created responsive layouts
+* Implemented user interactions
+* Worked on frontend functionality
+* Focused on usability and user experience
+
+**Stack**
+
+`React.js` `JavaScript` `HTML5` `CSS3`
+
+<br>
+
+<a href="YOUR_PROJECT_1_URL">
+<img src="https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+---
+
+## `02 // Expense Tracker`
+
+A web application designed to manage income and expenses efficiently.
+
+### Features
 
 ```text
-+ Symptom Input Interface
-+ Animal-Related Inputs
-+ Disease Information
-+ Healthcare Recommendations
-+ User-Friendly Web Pages
-+ Responsive Interface
++ Add Transactions
++ Update Transactions
++ Delete Transactions
++ Categorize Expenses
++ View Financial Records
++ Expense Summaries
 ```
 
-**My Contributions**
+**Stack**
 
-- Developed frontend interfaces for the veterinary care chatbot.
-- Designed pages for symptom input and disease-related information.
-- Implemented frontend functionality using HTML, CSS and JavaScript.
-- Improved interface usability and user experience.
+`Java` `Spring Boot` `SQL` `MySQL` `REST APIs`
 
-**Technology Stack**
+<br>
 
-`HTML5` `CSS3` `JavaScript`
+<a href="YOUR_PROJECT_2_URL">
+<img src="https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-\<br>
+---
 
-\<a href="YOUR_PROJECT_2_URL">
-\<img src="[https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
+## `03 // CRM & Inventory Management`
+
+Worked with **Odoo** in CRM and inventory-management workflows.
+
+### Areas
+
+```text
+CRM
+ ├── Customer Management
+ └── Business Workflows
+
+Inventory
+ ├── Inventory Management
+ └── Data Organization
+```
+
+**Technology**
+
+`Odoo` `CRM` `Inventory Management` `ERP`
+
+<br>
+
+<a href="YOUR_PROJECT_3_URL">
+<img src="https://img.shields.io/badge/%3E%20VIEW%20PROJECT-00FF41?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
 ---
 
 # `> DEVELOPMENT_FLOW`
 
-\<div align="center">
+<div align="center">
 
 ```text
-                    ┌─────────────────────┐
-                    │       CLIENT        │
-                    │   Frontend / UI     │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   REST CONTROLLER   │
-                    │   Spring Boot API   │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │   SERVICE LAYER     │
-                    │   Business Logic    │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │  REPOSITORY LAYER   │
-                    │    JPA / JDBC       │
-                    └──────────┬──────────┘
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │       MYSQL         │
-                    │      DATABASE       │
-                    └─────────────────────┘
+                    ┌─────────────────┐
+                    │     CLIENT      │
+                    │  React / Web UI │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │   REST API      │
+                    │   CONTROLLER    │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │    SERVICE      │
+                    │ BUSINESS LOGIC  │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │   REPOSITORY    │
+                    │    JPA / JDBC   │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    ┌─────────────────┐
+                    │      MYSQL      │
+                    │    DATABASE     │
+                    └─────────────────┘
 ```
 
-\</div>
+</div>
 
 ---
 
 # `> DEVELOPMENT_TOOLS`
 
-| Tool                   | Purpose                         |
-| :--------------------- | :------------------------------ |
-| ☕ **Java**             | Backend Development             |
-| 🌱 **Spring Boot**     | Backend Development & REST APIs |
-| 🔐 **Spring Security** | Authentication & Authorization  |
-| 🗄️ **Hibernate**      | ORM & Database Integration      |
-| 🐬 **MySQL**           | Relational Database Management  |
-| 🐳 **Docker**          | Containerization                |
-| ☸️ **Kubernetes**      | Container Orchestration         |
-| ⚙️ **GitHub Actions**  | CI/CD Automation                |
-| 🧪 **JUnit**           | Unit Testing                    |
-| 🧪 **Mockito**         | Mock Testing                    |
-| 🔌 **Postman**         | API Testing                     |
-| 🐙 **Git / GitHub**    | Version Control                 |
-| 📦 **Maven**           | Build & Dependency Management   |
-| 💡 **IntelliJ IDEA**   | Java Development                |
-| 📝 **VS Code**         | Code Editing                    |
+| Tool                 | Purpose                       |
+| :------------------- | :---------------------------- |
+| ☕ **Java**           | Backend Development           |
+| 🌱 **Spring Boot**   | Backend & REST APIs           |
+| ⚛️ **React.js**      | Frontend Development          |
+| 🟨 **JavaScript**    | Web Development               |
+| 🌐 **HTML5 / CSS3**  | UI Development                |
+| 🐬 **MySQL**         | Database Management           |
+| 🔌 **Postman**       | API Testing                   |
+| 🐙 **Git / GitHub**  | Version Control               |
+| 📦 **Maven**         | Build & Dependency Management |
+| 💡 **IntelliJ IDEA** | Java Development              |
+| 📝 **VS Code**       | Frontend Development          |
+| 🏢 **Odoo**          | ERP / CRM                     |
 
 ---
 
 # `> GITHUB_ANALYTICS`
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=chartreuse-dark&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&theme=chartreuse-dark\&rank_icon=github\&include_all_commits=true)" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=chartreuse-dark&rank_icon=github&include_all_commits=true" height="180"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=chartreuse-dark](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&theme=chartreuse-dark)" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=chartreuse-dark" height="180"/>
 
-\</div>
+</div>
 
 ---
 
 # `> CONTRIBUTION_STREAK`
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&ring=00FF41&fire=00FF41&currStreakLabel=00FF41](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=dark\&hide_border=true\&ring=00FF41\&fire=00FF41\&currStreakLabel=00FF41)"/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&ring=00FF41&fire=00FF41&currStreakLabel=00FF41"/>
 
-\</div>
+</div>
 
 ---
 
 # `> ACTIVITY_LOG`
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=000000\&color=00ff41\&line=00ff41\&point=ffffff\&area=true\&hide_border=true)" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="95%"/>
 
-\</div>
+</div>
 
 ---
 
 # `> GITHUB_TROPHIES`
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=matrix\&no-frame=true\&no-bg=true\&margin-w=8)"/>
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&no-frame=true&no-bg=true&margin-w=8"/>
 
-\</div>
+</div>
 
 ---
 
@@ -479,23 +398,16 @@ Developer:
 Stack:
     Java
     Spring Boot
-    Hibernate
     MySQL
+    React.js
     REST APIs
-    Spring Security
-
-DevOps:
-    Docker
-    Kubernetes
-    GitHub Actions
-    CI/CD
 
 Status:
     OPEN_TO_WORK = true
 
 $ git commit -m "Keep learning. Keep building."
 
-[main] developer profile initialized successfully.
+[main] system initialized successfully.
 
 $ git push origin main
 
@@ -506,36 +418,36 @@ Everything up-to-date.
 
 # `> CONNECT`
 
-\<div align="center">
+<div align="center">
 
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge\&logo=linkedin\&logoColor=black)"/>
-\</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
 
-\<a href="YOUR_PORTFOLIO_URL">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/PORTFOLIO-00FF41?style=for-the-badge\&logo=googlechrome\&logoColor=black)"/>
-\</a>
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/PORTFOLIO-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
 
-\<a href="YOUR_RESUME_URL">
-\<img src="[https://img.shields.io/badge/RESUME-00FF41?style=for-the-badge&logo=readthedocs&logoColor=black](https://img.shields.io/badge/RESUME-00FF41?style=for-the-badge\&logo=readthedocs\&logoColor=black)"/>
-\</a>
+<a href="YOUR_RESUME_URL">
+<img src="https://img.shields.io/badge/RESUME-00FF41?style=for-the-badge&logo=readthedocs&logoColor=black"/>
+</a>
 
-\<a href="mailto\:ahamedfaiz-s\@outlook.com">
-\<img src="[https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black](https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge\&logo=gmail\&logoColor=black)"/>
-\</a>
+<a href="mailto:YOUR_EMAIL@example.com">
+<img src="https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=black"/>
+</a>
 
-\</div>
+</div>
 
-\<br>
+<br>
 
-\<div align="center">
+<div align="center">
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
 ║             > CONNECTION ESTABLISHED_                        ║
 ║                                                              ║
-║       Java • Spring Boot • Hibernate • MySQL                ║
+║       Java • Spring Boot • MySQL • React.js                  ║
 ║                                                              ║
 ║       Learn  →  Build  →  Debug  →  Improve                  ║
 ║                                                              ║
@@ -546,12 +458,12 @@ Everything up-to-date.
 
 ⭐ **Feel free to explore my repositories.**
 
-\</div>
+</div>
 
-\<br>
+<br>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00ff41,50:003300,100:000000\&height=100\&section=footer)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003300,100:000000&height=100&section=footer"/>
 
-\</div>
+</div>
